@@ -29,5 +29,5 @@ My local network includes PCs that run Hermes and other AI Agents.
 - Windows 11 - Agent name SVY Savvy.
 - Omarchy - Agent names are GBT Elon (GrokBot), CLD (Claude), and AKM Akamai (Hermes) 
 - n8n - N8N connects to Imua as agent.
-- Linux - SLK Slick (Hermes). It contains the Docket containers for n8n and Imua. Imua has MemPalce in it's container and a local MemPalace is used by Slick.
+- Linux - SLK Slick (Hermes). It contains the Docker containers for n8n and Imua. Imua has MemPalce in it's container and a local MemPalace is used by Slick.
 - RaspBerry-Pi - CRM-PI is a homemade CRM with attachment to Imua. It allows me to have separate workspaces for my different companies, connect to MailGun, connect to Windows 365, connect to GMail Workspace, and my wife's company. It also posts content to Social media, FB, IG, LinkedIn and X. Busy little guy.
